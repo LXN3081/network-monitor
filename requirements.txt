@@ -1,0 +1,11 @@
+# Network Monitor - Dependencies
+
+# Core
+scapy>=2.5.0
+dpkt>=1.9.0
+PyQt5>=5.15.0
+pyqtgraph>=0.13.0
+SQLAlchemy>=2.0.0
+
+# Utils
+colorlog>=6.7.0
